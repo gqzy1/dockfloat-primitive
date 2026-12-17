@@ -36,3 +36,11 @@ Deploy contract.py without constructor arguments. Each sender can write once per
 All inputs are public. Validators compare independent model interpretations of supplied text. Shared errors or hostile instructions can still produce incorrect rows. Inspect the stored rows before relying on the calculation. Disagreement can prevent a successful write.
 
 Run `python3 test.py` with the standard library. The mock supplies model responses and exercises disagreement, malformed data and sender isolation. An independent simulator checks all starting inventories across 1,024 two-dock scenarios.
+
+## Stable Studionet (61999)
+
+[Contract 0xfF56964797Df81159204985cD3Cb4855A9776919](https://explorer-studio.genlayer.com/address/0xfF56964797Df81159204985cD3Cb4855A9776919) · [Deployment](https://explorer-studio.genlayer.com/tx/0xf46ae3655a693ab194c620f2c060217f7bdfab3232bab2e747573ec5878a1401) · [Example write](https://explorer-studio.genlayer.com/tx/0xf0ee50a3c9ffa93c823387dfb7eb192d65805da6f71381aadfa9fea99a46dcdc)
+
+Both transactions finalized with SUCCESS and MAJORITY_AGREE. The [network record](network.json) includes individual votes, the SHA-256 digest of the deployed source and the decoded response. Idle entries do not count as agreement.
+
+To reproduce the read in Studio, call `get("0x974dEb123b5Dd049eA01DC97a1B121283E009654", "demo1")`. Compare the parsed JSON with `readback.decoded`. This is a public example. Use a different sender or a fresh reference to run another case.

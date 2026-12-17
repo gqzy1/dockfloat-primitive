@@ -1,0 +1,97 @@
+{
+  "network": "Stable Studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js 2.2.1",
+  "source_sha256": "7116a516c7192e21598dd677036899c5ee425bb202213123abc26abaf3b4be68",
+  "contract": "0xfF56964797Df81159204985cD3Cb4855A9776919",
+  "sender": "0x974dEb123b5Dd049eA01DC97a1B121283E009654",
+  "deploy": {
+    "hash": "0xf46ae3655a693ab194c620f2c060217f7bdfab3232bab2e747573ec5878a1401",
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "txExecutionResultName": "FINISHED_WITH_RETURN",
+    "leader_only": false,
+    "execution_result": "SUCCESS",
+    "votes": {
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+    },
+    "fee_value": "100000000000010352",
+    "user_value": 0
+  },
+  "write": {
+    "hash": "0xf0ee50a3c9ffa93c823387dfb7eb192d65805da6f71381aadfa9fea99a46dcdc",
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "txExecutionResultName": "FINISHED_WITH_RETURN",
+    "leader_only": false,
+    "execution_result": "SUCCESS",
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "disagree",
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+    },
+    "fee_value": "100000000000010352",
+    "user_value": 0
+  },
+  "readback": {
+    "method": "get",
+    "args": [
+      "0x974dEb123b5Dd049eA01DC97a1B121283E009654",
+      "demo1"
+    ],
+    "decoded": {
+      "input": {
+        "docks": {
+          "Hill": 6,
+          "Port": 5
+        },
+        "moves": [
+          "Three bikes arrived at Port from Hill.",
+          "Port sent five bikes back to Hill."
+        ]
+      },
+      "result": {
+        "feasible": true,
+        "fleet_max": 6,
+        "fleet_min": 5,
+        "stations": {
+          "Hill": {
+            "extra_slots": 0,
+            "max_start": 4,
+            "min_start": 3,
+            "net": 2,
+            "peak_at": 2,
+            "trough_at": 1
+          },
+          "Port": {
+            "extra_slots": 0,
+            "max_start": 2,
+            "min_start": 2,
+            "net": -2,
+            "peak_at": 1,
+            "trough_at": 2
+          }
+        }
+      },
+      "rows": [
+        [
+          "Hill",
+          "Port",
+          3
+        ],
+        [
+          "Port",
+          "Hill",
+          5
+        ]
+      ]
+    }
+  }
+}
